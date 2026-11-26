@@ -1,0 +1,181 @@
+{
+  "catalog": {
+    "tce_rows": 34032,
+    "koi_rows": 9564,
+    "joined_rows": 37901,
+    "labeled_rows": 15797,
+    "planet_like": 8032,
+    "false_positive": 7765,
+    "unique_stars_in_labeled_sample": 7087,
+    "test_rows_whose_star_is_also_in_train": {
+      "count": 2669,
+      "fraction": 0.675696
+    }
+  },
+  "notebook_split": {
+    "random_forest": {
+      "accuracy": 0.851139,
+      "roc_auc": 0.921744,
+      "average_precision": 0.917106,
+      "precision": 0.845331,
+      "recall": 0.865538,
+      "false_positive_rate": 0.163749,
+      "confusion_matrix": [
+        [
+          1624,
+          318
+        ],
+        [
+          270,
+          1738
+        ]
+      ],
+      "n_test": 3950
+    },
+    "random_forest_tuned": {
+      "accuracy": 0.85443,
+      "roc_auc": 0.92819,
+      "average_precision": 0.928782,
+      "precision": 0.861686,
+      "recall": 0.8501,
+      "false_positive_rate": 0.141092,
+      "confusion_matrix": [
+        [
+          1668,
+          274
+        ],
+        [
+          301,
+          1707
+        ]
+      ],
+      "n_test": 3950
+    },
+    "multilayer_perceptron": {
+      "accuracy": 0.828861,
+      "roc_auc": 0.905826,
+      "average_precision": 0.901069,
+      "precision": 0.810345,
+      "recall": 0.866036,
+      "false_positive_rate": 0.209578,
+      "confusion_matrix": [
+        [
+          1535,
+          407
+        ],
+        [
+          269,
+          1739
+        ]
+      ],
+      "n_test": 3950
+    },
+    "snr_threshold": {
+      "accuracy": 0.61038,
+      "roc_auc": 0.559145,
+      "average_precision": 0.492764,
+      "precision": 0.573765,
+      "recall": 0.908367,
+      "false_positive_rate": 0.697734,
+      "confusion_matrix": [
+        [
+          587,
+          1355
+        ],
+        [
+          184,
+          1824
+        ]
+      ],
+      "n_test": 3950,
+      "threshold": 8.3472,
+      "train_accuracy": 0.610619
+    }
+  },
+  "star_holdout": {
+    "random_forest": {
+      "accuracy": 0.841215,
+      "roc_auc": 0.909364,
+      "average_precision": 0.903926,
+      "precision": 0.839721,
+      "recall": 0.838053,
+      "false_positive_rate": 0.155706,
+      "confusion_matrix": [
+        [
+          1746,
+          322
+        ],
+        [
+          326,
+          1687
+        ]
+      ],
+      "n_test": 4081
+    },
+    "n_train": 11716,
+    "n_test": 4081
+  },
+  "period_matched_within_1pct_star_holdout": {
+    "rows": 9029,
+    "random_forest": {
+      "accuracy": 0.857764,
+      "roc_auc": 0.929905,
+      "average_precision": 0.900872,
+      "precision": 0.811528,
+      "recall": 0.87996,
+      "false_positive_rate": 0.159566,
+      "confusion_matrix": [
+        [
+          1085,
+          206
+        ],
+        [
+          121,
+          887
+        ]
+      ],
+      "n_test": 2299
+    }
+  },
+  "physics": {
+    "rows": 37901,
+    "flagged": 8005,
+    "clear": 29896,
+    "flag_radius": 2451,
+    "flag_snr": 1119,
+    "flag_duration": 5238,
+    "median_rp_re": 2.502414,
+    "median_snr_est": 65.836762,
+    "median_a_au": 0.16498,
+    "radius_classes": {
+      "Mini-Neptune": 12908,
+      "Earth-size": 7388,
+      "Super-Earth": 7068,
+      "Gas giant": 3841,
+      "Neptune-like": 3437,
+      "Stellar/brown-dwarf": 3257,
+      "Unknown": 2
+    },
+    "followup": {
+      "period_matched_unflagged_planet_like": 3996,
+      "earth_to_mini_neptune": 3472,
+      "by_class": {
+        "Mini-Neptune": 1552,
+        "Super-Earth": 1177,
+        "Earth-size": 743,
+        "Gas giant": 284,
+        "Neptune-like": 198,
+        "Stellar/brown-dwarf": 42
+      }
+    }
+  },
+  "feature_importances": {
+    "tce_period": 0.192703,
+    "tce_duration": 0.104207,
+    "tce_depth": 0.134541,
+    "tce_impact": 0.144816,
+    "tce_model_snr": 0.169026,
+    "tce_sradius": 0.083304,
+    "Rp_est": 0.171402
+  }
+}

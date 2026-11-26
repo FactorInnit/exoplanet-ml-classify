@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: Exoplanet classification using machine learning
+message: If you use this analysis, please cite it.
+type: software
+authors:
+  - family-names: Gondkar
+    given-names: Tannay
+year: 2025
+abstract: >-
+  Classification of NASA Kepler Q1–Q17 DR25 threshold-crossing events joined
+  to the cumulative KOI catalog. A random forest on transit features reaches
+  a ROC AUC of 0.92, and a physics screen flags 8,005 of 37,901 joined signals.
+keywords:
+  - exoplanets
+  - Kepler
+  - transit
+  - random forest
